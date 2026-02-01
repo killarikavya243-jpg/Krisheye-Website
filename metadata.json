@@ -1,0 +1,8 @@
+{
+  "name": "Krisheye - AI Agricultural Advisor",
+  "description": "A real-time cultural advisory platform for farmers to diagnose crop issues and receive actionable, step-by-step agricultural guidance in their native language.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
